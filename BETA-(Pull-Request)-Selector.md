@@ -2,7 +2,7 @@ This is a temporary interface before I create the proper BETA Selector on the si
 
 **Codename** (usually just branch name) | Pull Request (PR) | Author | Last updated
 
-[**vanilla** | N/A | Yacine-Book | 12/18/2025](https://ytm15.github.io/app) (will likely be replaced with a mirror at a later date)
+[**main** | vanilla | Yacine-Book | 12/18/2025](https://ytm15.github.io/app) (will likely be replaced with a mirror at a later date)
 
 [**cors2** | #60 | legoskid | 1/21/2026](https://ytm15-beta-org.github.io/app)
 
