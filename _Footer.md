@@ -1,1 +1,3 @@
 © 2015-2020, YouTube and Google | (ↄ) 2024-2025, Yacine's remakes | (ↄ) 2025-2026, legoskid (for Pull Request #60/#65) | (ↄ) 2025-2026, Entinty1999 (for YTm15 BETA specific code)
+
+Please note that YTm15, and therefore YTm15 BETA, is not associated with, affiliated with, developed, approved, or endorsed by YouTube or Google!
