@@ -1,6 +1,6 @@
 This is a temporary interface before I create the proper BETA Selector on the site itself. If you have any feedback for this feature, please leave an issue on our issues page!
 
-**Codename** (usually just branch name) | Pull Request (PR) | Author | Last updated
+**Branch** | Pull Request | Author | Last updated
 
 [**main** | vanilla | Yacine-Book | 12/18/2025](https://ytm15.github.io/app) (will likely be replaced with a mirror at a later date)
 
