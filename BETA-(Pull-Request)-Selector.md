@@ -6,6 +6,6 @@ This is a temporary interface before I create the proper BETA Selector on the si
 
 [**cors2** | #60 | legoskid | 1/30/2026](https://ytm15-beta-org.github.io/app)
 
-[**eracast** | #65 | legoskid | 1/20/2026](https://ytm15-beta-org.github.io/eracast) (highly experimental hosting, subject to change)
+[**eracast** | #65 | legoskid | 2/4/2026](https://ytm15-beta-org.github.io/eracast) (highly experimental hosting, subject to change)
 
-YTm15 BETA was last updated 1/26/2026. This page was last updated 1/29/2026.
+YTm15 BETA was last updated 1/26/2026. This page was last updated 2/4/2026.
