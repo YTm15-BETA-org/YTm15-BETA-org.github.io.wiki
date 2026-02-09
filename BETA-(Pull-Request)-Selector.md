@@ -2,10 +2,12 @@ This is a temporary interface before I create the proper BETA Selector on the si
 
 **Branch** | Pull Request | Author | Last updated
 
-[**main** | vanilla | Yacine-Book | 12/18/2025](https://ytm15.github.io/app) (will likely be replaced with a mirror at a later date)
+[**main** | vanilla | Yacine-Book | 12/18/2025](https://ytm15-beta-org.github.io/vanilla-mirror)
 
-[**cors2** | #60 | legoskid | 2/6/2026](https://ytm15-beta-org.github.io/app)
+[**cors2** | #60 | legoskid | 2/7/2026](https://ytm15-beta-org.github.io/app)
 
 [**eracast** | #65 | legoskid | 1/20/2026](https://ytm15-beta-org.github.io/eracast) (highly experimental hosting, subject to change)
 
-YTm15 BETA (global changes across all pulls) was last updated 1/26/2026. This page was last updated 2/6/2026.
+Notice: all instances here are mirrors of the originals with minor modifications by Entinty1999. These changes include correct links, branding, and the YTm15 BETA / Mirror changelog. None of these changes should affect usage in any major way, and if they somehow do, please make sure to report them at our issues page.
+
+YTm15 BETA (global changes across all pulls) was last updated 2/8/2026. This page was last updated 2/8/2026.
