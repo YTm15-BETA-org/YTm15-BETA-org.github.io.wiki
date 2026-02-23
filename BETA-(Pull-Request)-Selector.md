@@ -4,7 +4,7 @@ This is a temporary interface before I create the proper BETA Selector on the si
 
 [**main** | vanilla | Yacine-Book | 12/18/2025](https://ytm15-beta-org.github.io/vanilla-mirror)
 
-[**cors2** | #60 | legoskid | 2/12/2026](https://ytm15-beta-org.github.io/app)
+[**cors2** | #60 | legoskid | 2/16/2026](https://ytm15-beta-org.github.io/app)
 
 [**eracast** | #65 | legoskid | 1/20/2026](https://ytm15-beta-org.github.io/eracast) (highly experimental hosting, subject to change)
 
