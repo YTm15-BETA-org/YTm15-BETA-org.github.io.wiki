@@ -2,12 +2,12 @@ This is a (maybe) temporary interface before I (maybe) create a proper BETA Sele
 
 **Branch** | Pull Request | Author | Last updated
 
-[**main** | vanilla | Yacine-Book | 6/5/2026](https://ytm15-beta-org.github.io/vanilla-mirror)
+[**main** | vanilla | Yacine-Book | 6/5/2026](https://ytm15.github.io)
 
 [**cors2** | #60 | legoskid | 4/24/2026](https://ytm15-beta-org.github.io/app)
 
 [**eracast** | #65 | legoskid | 1/20/2026](https://ytm15-beta-org.github.io/eracast)
 
-Notice: all instances here are mirrors of the originals with minor modifications by Entinty1999. These changes include correct links, branding, and the YTm15 BETA / Mirror changelog. None of these changes should affect usage in any major way, and if they somehow do, please make sure to report them at our issues page.
+Notice: all instances (excluding vanilla for now) here are mirrors of the originals with minor modifications by Entinty1999. These changes include correct links, branding, and the YTm15 BETA / Mirror changelog. None of these changes should affect usage in any major way, and if they somehow do, please make sure to report them at our issues page.
 
 YTm15 BETA (global changes across all pulls) was last updated 2/14/2026. This page was last updated 6/5/2026.
