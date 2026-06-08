@@ -4,7 +4,7 @@ This is a (maybe) temporary interface before I (maybe) create a proper BETA Sele
 
 [**main** | vanilla | Yacine-Book | 6/5/2026](https://ytm15.github.io)
 
-[**cors2** | #60 | legoskid | 6/7/2026](https://ytm15-beta-org.github.io/app)
+[**cors2** | #60 | legoskid | 6/6/2026](https://ytm15-beta-org.github.io/app)
 
 [**eracast** | #65 | legoskid | 1/20/2026](https://ytm15-beta-org.github.io/eracast)
 
