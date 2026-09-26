@@ -6,7 +6,7 @@ This is a (maybe) temporary interface before I (maybe) create a proper BETA Sele
 
 [**cors2** | #60 | legoskid | 9/25/2026](https://ytm15-beta-org.github.io/app)
 
-[**eracast** | #65 | legoskid | 1/20/2026](https://ytm15-beta-org.github.io/eracast)
+[**eracast** | #65 | legoskid | 9/24/2026](https://ytm15-beta-org.github.io/eracast)
 
 Notice: all instances (excluding vanilla for now) here are mirrors of the originals with minor modifications by Entinty1999. These changes include correct links, branding, and the YTm15 BETA changelog. None of these changes should affect usage in any major way, and if they somehow do, please make sure to report them at our issues page.
 
